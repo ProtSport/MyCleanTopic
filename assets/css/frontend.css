@@ -1,0 +1,438 @@
+/**
+ * B Contact Form - Frontend Styles
+ * Styles for form display on frontend
+ */
+
+/* Form Container */
+.bcf-form-container {
+    max-width: 600px;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.bcf-form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Labels */
+.bcf-form label {
+    display: block;
+    font-weight: 600;
+    color: #333333;
+    cursor: pointer;
+}
+
+.bcf-form label .required {
+    color: #dc3232;
+    margin-left: 3px;
+}
+
+/* Input Fields */
+.bcf-field {
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 1.4;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.bcf-field:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+.bcf-field::placeholder {
+    color: #999999;
+    opacity: 1;
+}
+
+/* Textarea */
+textarea.bcf-field {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Select */
+select.bcf-field {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 12px center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    padding-right: 40px;
+    appearance: none;
+}
+
+/* Group Title for Radio and Checkbox */
+.bcf-group-title {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333333;
+    line-height: 1.4;
+}
+
+.bcf-group-title .required {
+    color: #dc3232;
+    margin-left: 3px;
+}
+
+/* Radio and Checkbox Groups */
+.bcf-radio-group,
+.bcf-checkbox-group {
+    margin-bottom: 20px;
+}
+
+.bcf-radio-label,
+.bcf-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.bcf-radio-label:last-child,
+.bcf-checkbox-label:last-child {
+    margin-bottom: 0;
+}
+
+.bcf-radio-group input[type="radio"],
+.bcf-checkbox-group input[type="checkbox"] {
+    width: auto;
+    margin: 0 8px 0 0;
+    flex-shrink: 0;
+}
+
+/* Submit Button */
+.bcf-submit-btn {
+    background: #0073aa;
+    color: #ffffff;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    width: auto;
+    min-width: 120px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+.bcf-submit-btn:hover {
+    background: #005a87;
+    transform: translateY(-1px);
+}
+
+.bcf-submit-btn:active {
+    transform: translateY(0);
+}
+
+.bcf-submit-btn:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.bcf-submit-btn.bcf-loading {
+    position: relative;
+    color: transparent;
+}
+
+.bcf-submit-btn.bcf-loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid #ffffff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: bcf-spin 0.8s linear infinite;
+}
+
+@keyframes bcf-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Dividers */
+.bcf-form hr {
+    border: none;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 10px 0;
+}
+.bcf-radio-group .bcf-radio-label,.bcf-checkbox-group .bcf-checkbox-label{
+    font-weight: 400;
+}
+
+/* Required Field Validation */
+.bcf-field.bcf-required.bcf-error {
+    border-color: #dc3232;
+    box-shadow: 0 0 0 3px rgba(220, 50, 50, 0.1);
+}
+
+/* Messages */
+.bcf-form-messages {
+    margin-top: 20px;
+}
+
+.bcf-message {
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.bcf-message.bcf-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.bcf-message.bcf-info {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+.bcf-message.bcf-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Field Errors */
+.bcf-field-error {
+    display: block;
+    color: #dc3232;
+    font-size: 14px;
+    margin-top: -15px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .bcf-form {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .bcf-field {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    .bcf-submit-btn {
+        width: 100%;
+        padding: 16px;
+    }
+}
+
+/* RTL Support */
+.rtl .bcf-radio-label,
+.rtl .bcf-checkbox-label {
+    direction: rtl;
+}
+
+.rtl .bcf-radio-group input[type="radio"],
+.rtl .bcf-checkbox-group input[type="checkbox"] {
+    margin: 0 0 0 8px;
+}
+
+.rtl select.bcf-field {
+    background-position: left 12px center;
+    padding-left: 40px;
+    padding-right: 16px;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .bcf-field {
+        border-width: 3px;
+    }
+    
+    .bcf-submit-btn {
+        border: 2px solid #000000;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .bcf-field,
+    .bcf-submit-btn {
+        transition: none;
+    }
+    
+    .bcf-submit-btn.bcf-loading::after {
+        animation: none;
+    }
+}
+
+/* Thank You Popup Styles */
+#bcf-thank-you-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bcf-popup-content {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    animation: bcf-popup-slide-in 0.3s ease-out;
+}
+
+@keyframes bcf-popup-slide-in {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.bcf-popup-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.bcf-popup-header h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.bcf-popup-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 0;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+    position: absolute;
+    right: 10px;
+    background-color: #f3f4f6;
+    top: 10px;
+}
+
+.bcf-popup-close:hover {
+    background-color: #D6D6D6;
+}
+
+.bcf-popup-body {
+    padding: 20px 24px;
+    text-align: center;
+}
+
+.bcf-popup-body p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+.bcf-popup-footer {
+    padding: 16px 24px 24px;
+    text-align: center;
+}
+
+.bcf-popup-ok {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 100px;
+}
+
+.bcf-popup-ok:hover {
+    background: #006391;
+    transform: translateY(-1px);
+}
+
+.bcf-popup-ok:active {
+    transform: translateY(0);
+}
+
+/* Responsive popup */
+@media (max-width: 768px) {
+    .bcf-popup-content {
+        width: 95%;
+        margin: 20px;
+    }
+    
+    .bcf-popup-header,
+    .bcf-popup-body,
+    .bcf-popup-footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .bcf-popup-header h3 {
+        font-size: 18px;
+    }
+    
+    .bcf-popup-body p {
+        font-size: 15px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .bcf-submit-btn {
+        display: none;
+    }
+    
+    .bcf-form {
+        box-shadow: none;
+        border: 1px solid #000000;
+    }
+    
+    #bcf-thank-you-popup {
+        display: none !important;
+    }
+}

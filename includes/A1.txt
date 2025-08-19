@@ -1,0 +1,40 @@
+Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [name] => Test Form 12
+            [title] => Test Form 12
+            [form_structure] => <label> [text* your-name] </label>
+
+<label> [email* your-email] </label>
+
+<label> [text* your-subject] </label>
+
+<label> [textarea your-message] </label>
+
+[submit "Send"]
+            [email_template] => <p><strong>From:</strong> [your-name] &lt;[your-email]&gt;</p><p><strong>Subject:</strong> [your-subject]</p><p><strong>Message:</strong> [your-message]</p>
+            [recipient_email] => andriy.prots94@gmail.com
+            [cc_recipients] => andriyredstone@gmail.com
+            [sender_email] => Contact-Formwordpress@contactform.wplive.fun
+            [subject_line] => New Contact Form Submission
+            [additional_headers] => Reply-To: [your-email]
+            [redirect_url] => 
+            [action_type] => popup
+            [popup_title] => Thank You!
+            [popup_message] => Your message has been sent successfully.
+            [form_messages] => {"error": "Error sending message. Please try again.", "success": "Message sent successfully!", "required": "This field is required", "email_invalid": "Please enter a valid email address", "phone_invalid": "Please enter a valid phone number", "number_invalid": "Please enter a valid number", "validation_errors": "One or more fields contain invalid data. Please check them and try again."}
+            [created_at] => 2025-08-18 16:48:14
+            [updated_at] => 2025-08-18 16:59:28
+        )
+
+    [1] => Array
+        (
+            [your-name] => Test REDSTONE 2
+            [your-email] => andriy.prots94@gmail.com
+            [your-subject] => My site
+            [your-message] => dsads
+        )
+
+)

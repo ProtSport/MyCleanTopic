@@ -1,0 +1,351 @@
+/* Blacklist Management Styles */
+
+.bcf-add-ip-form {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.bcf-add-ip-form h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #23282d;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.bcf-blacklist-table {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.bcf-blacklist-table h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #23282d;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.bcf-blacklist-table table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.bcf-blacklist-table th {
+    background: #f9f9f9;
+    border-bottom: 1px solid #ccd0d4;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.bcf-blacklist-table td {
+    padding: 12px;
+    border-bottom: 1px solid #f0f0f1;
+    vertical-align: middle;
+}
+
+.bcf-blacklist-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.bcf-blacklist-table .button {
+    margin-right: 5px;
+}
+
+/* Modal Styles */
+.bcf-modal {
+    display: none;
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.bcf-modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    width: 50%;
+    max-width: 500px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.bcf-modal-close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.bcf-modal-close:hover,
+.bcf-modal-close:focus {
+    color: #000;
+    text-decoration: none;
+}
+
+.bcf-modal h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #23282d;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.bcf-modal label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.bcf-modal textarea {
+    width: 100%;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.bcf-modal textarea:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+    outline: none;
+}
+
+.bcf-modal .submit {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.bcf-modal .button {
+    margin-left: 10px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+    .bcf-modal-content {
+        width: 90%;
+        margin: 10% auto;
+        padding: 20px;
+    }
+    
+    .bcf-blacklist-table {
+        overflow-x: auto;
+    }
+    
+    .bcf-blacklist-table table {
+        min-width: 600px;
+    }
+    
+    .bcf-add-ip-form .form-table td {
+        padding-left: 0;
+    }
+    
+    .bcf-add-ip-form .form-table th {
+        padding-left: 0;
+        padding-bottom: 5px;
+    }
+}
+
+/* Success and Error Messages */
+.notice {
+    margin: 20px 0;
+    padding: 12px;
+    border-left: 4px solid #00a32a;
+    background: #fff;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.notice.notice-error {
+    border-left-color: #d63638;
+}
+
+.notice.notice-success {
+    border-left-color: #00a32a;
+}
+
+/* Form Field Styling */
+.form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+    line-height: 1.3;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.form-table td {
+    padding: 15px 10px;
+    line-height: 1.3;
+    vertical-align: top;
+}
+
+.form-table input[type="text"],
+.form-table input[type="email"] {
+    width: 25em;
+    max-width: 100%;
+}
+
+.form-table textarea {
+    width: 99%;
+    max-width: 100%;
+}
+
+/* Button Styling */
+.button-primary {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.button-primary:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+.button-link-delete {
+    color: #a00;
+    text-decoration: none;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.button-link-delete:hover {
+    color: #dc3232;
+    text-decoration: underline;
+}
+
+/* Description field styling */
+.bcf-blacklist-table td:nth-child(2) {
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+/* Date column styling */
+.bcf-blacklist-table td:nth-child(3) {
+    white-space: nowrap;
+    color: #666;
+    font-size: 13px;
+}
+
+/* Import/Export Section Styling */
+.bcf-import-export-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.bcf-import-export-section h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #23282d;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.bcf-import-export-buttons {
+    margin-bottom: 15px;
+}
+
+.bcf-import-export-buttons form {
+    margin-bottom: 10px;
+}
+
+.bcf-import-export-buttons input[type="file"] {
+    padding: 5px;
+    border-radius: 3px;
+    background: #fff;
+}
+
+.bcf-import-export-buttons input[type="file"]:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+    outline: none;
+}
+
+.bcf-import-export-section .description {
+    color: #666;
+    font-style: italic;
+    margin: 0;
+    font-size: 13px;
+}
+
+/* Responsive design for import/export section */
+@media screen and (max-width: 782px) {
+    .bcf-import-export-buttons form {
+        display: block;
+        margin-bottom: 15px;
+    }
+    
+    .bcf-import-export-buttons input[type="file"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* Export button styling */
+#bcf-export-blacklist {
+    transition: all 0.3s ease;
+}
+
+#bcf-export-blacklist:hover {
+    background-color: #005a87;
+    border-color: #005a87;
+    color: #fff;
+}
+
+#bcf-export-blacklist:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+#bcf-export-blacklist{
+    margin-bottom: 15px;
+}
+
+/* Loading animation for export button */
+#bcf-export-blacklist:disabled::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-left: 8px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

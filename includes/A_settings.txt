@@ -1,0 +1,11 @@
+Array
+(
+    [email_method] => smtp
+    [smtp_host] => mail.adm.tools
+    [smtp_port] => 587
+    [smtp_encryption] => tls
+    [smtp_username] => test@redstone.agency
+    [smtp_password] => G545MPhe8t
+    [from_email] => andriy.prots94@gmail.com
+    [from_name] => B Contact Form
+)

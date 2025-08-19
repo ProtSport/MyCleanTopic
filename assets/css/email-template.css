@@ -1,0 +1,224 @@
+/**
+ * Email Template Styles
+ * Styles for the email template configuration page
+ */
+
+.bcf-email-template-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.bcf-template-settings {
+    flex: 1;
+    max-width: 500px;
+}
+
+.bcf-template-preview {
+    flex: 1;
+    position: sticky;
+    top: 32px;
+}
+
+.bcf-preview-container {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.bcf-email-preview {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.bcf-email-container {
+    border: 1px solid #ddd;
+}
+
+.bcf-email-header {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+}
+
+.bcf-email-content {
+    padding: 30px;
+}
+
+.bcf-email-footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+}
+
+.spinner {
+    display: none;
+}
+
+.spinner.is-active {
+    display: inline-block;
+}
+
+/* Color picker enhancements */
+.wp-picker-container {
+    display: inline-block;
+}
+
+.wp-picker-container .wp-color-result {
+    margin-right: 10px;
+}
+
+/* Form table enhancements */
+.form-table th {
+    width: 200px;
+}
+
+.form-table td {
+    padding: 15px 10px;
+}
+
+.form-table h3 {
+    margin: 0 0 10px 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    color: #23282d;
+}
+
+.wp-picker-input-wrap label{
+    display: none !important;
+}
+
+/* Ace Editor Styles */
+#ace-editor-container {
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #f8f9fa;
+}
+
+#ace-editor-container .ace_editor {
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Custom HTML Template Field */
+#custom_html_field {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+#custom_html_field .description {
+    margin-top: 10px;
+    color: #666;
+    font-style: italic;
+}
+
+#reset_html_template {
+    margin-top: 10px;
+}
+
+/* Ace Editor Toolbar */
+.ace-editor-toolbar {
+    background: #f1f1f1;
+    padding: 8px 12px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #666;
+}
+
+.ace-editor-toolbar .ace-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ace-editor-toolbar .ace-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.ace-editor-toolbar button {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 4px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.ace-editor-toolbar button:hover {
+    background: #f0f0f0;
+}
+
+/* Notification styles */
+.bcf-notification {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.bcf-notification.notice-success {
+    border-left-color: #46b450;
+}
+
+.bcf-notification.notice-error {
+    border-left-color: #dc3232;
+}
+
+.bcf-notification p {
+    margin: 0;
+    padding: 8px 0;
+}
+
+/* Submit button area */
+.submit {
+    margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+    .bcf-email-template-container {
+        flex-direction: column;
+    }
+    
+    .bcf-template-settings {
+        max-width: none;
+    }
+    
+    .bcf-template-preview {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .bcf-email-template-container {
+        gap: 20px;
+    }
+    
+    .bcf-preview-container {
+        padding: 15px;
+    }
+    
+    .bcf-email-preview {
+        padding: 15px;
+    }
+    
+    #ace-editor-container {
+        height: 300px !important;
+    }
+    
+    .ace-editor-toolbar {
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start;
+    }
+} 

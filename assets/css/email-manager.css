@@ -1,0 +1,212 @@
+/**
+ * Email Manager Styles
+ * Styles for the email manager page
+ */
+
+.bcf-email-manager-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.bcf-email-settings {
+    flex: 2;
+}
+
+.bcf-email-test {
+    flex: 1;
+    max-width: 400px;
+}
+
+.bcf-settings-section,
+.bcf-test-section {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.bcf-settings-section h2,
+.bcf-test-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    color: #23282d;
+}
+.regular-email-field{
+    width: 100% !important;
+}
+/* Form table enhancements */
+.form-table th {
+    width: 200px;
+}
+
+.form-table td {
+    padding: 15px 10px;
+}
+
+.form-table h3 {
+    margin: 0 0 10px 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    color: #23282d;
+}
+
+/* Priority Method Selection */
+.bcf-priority-method {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.bcf-priority-method h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #23282d;
+}
+
+/* Email Tabs */
+.bcf-email-tabs {
+    margin-bottom: 20px;
+}
+
+.bcf-tab-nav {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.bcf-tab-button {
+    background: #f1f1f1;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    padding: 10px 20px;
+    margin-right: 1px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+.bcf-tab-button:hover {
+    background: #e5e5e5;
+    color: #333;
+}
+
+.bcf-tab-button.active {
+    background: #fff;
+    color: #0073aa;
+    border-bottom: 1px solid #fff;
+    margin-bottom: -1px;
+}
+.bcf-tab-nav .bcf-tab-button:first-child {
+    border-top-left-radius: 4px;
+}
+.bcf-tab-nav .bcf-tab-button:last-child {
+    border-top-right-radius: 4px;
+    margin-right: 0;
+}
+.bcf-tab-content {
+    display: none;
+    padding: 20px 0;
+}
+
+.bcf-tab-content.active {
+    display: block;
+}
+
+/* SMTP Settings */
+#smtp_settings {
+    border-radius: 4px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+#smtp_settings tr {
+    background: transparent;
+}
+
+/* Submit button area */
+.submit {
+    margin-bottom: 20px;
+}
+
+.spinner {
+    display: none;
+}
+
+.spinner.is-active {
+    display: inline-block;
+}
+
+/* Test email result */
+#test_email_result {
+    margin-top: 15px;
+}
+
+#test_email_result .notice {
+    margin: 0;
+}
+
+/* Notification styles */
+.bcf-notification {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.bcf-notification.notice-success {
+    border-left-color: #46b450;
+}
+
+.bcf-notification.notice-error {
+    border-left-color: #dc3232;
+}
+
+.bcf-notification p {
+    margin: 0;
+    padding: 8px 0;
+}
+
+.bcf-notification ul {
+    margin: 5px 0 0 20px;
+    padding: 0;
+}
+
+.bcf-notification li {
+    margin: 2px 0;
+}
+.field-label label{
+    font-size: 14px;
+    margin-bottom: 2px;
+    display: block;
+}
+/* Responsive design */
+@media (max-width: 1200px) {
+    .bcf-email-manager-container {
+        flex-direction: column;
+    }
+    
+    .bcf-email-test {
+        max-width: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .bcf-email-manager-container {
+        gap: 20px;
+    }
+    
+    .bcf-settings-section,
+    .bcf-test-section {
+        padding: 15px;
+    }
+    
+    .form-table th {
+        width: 150px;
+    }
+}
